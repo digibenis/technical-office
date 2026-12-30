@@ -1,4 +1,4 @@
-name: Deploy Technical Office to Pages
+name: Deploy Parsino to Pages
 
 on:
   push:
@@ -16,7 +16,7 @@ jobs:
     steps:
       - name: Download site archive
         run: |
-          curl -sSL -o site.zip https://filebin.net/db1798581689shop/techshop-digibenis.zip
+          curl -sSL -o site.zip https://filebin.net/parsinow1798597621/parsinow-techshop.zip
           ls -l site.zip
           unzip -q site.zip -d _site
           ls _site | head -20
