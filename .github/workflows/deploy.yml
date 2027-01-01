@@ -14,16 +14,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Download site archive
-        run: |
-          curl -sSL -o site.zip https://filebin.net/parsinow1798597621/parsinow-techshop.zip
-          ls -l site.zip
-          unzip -q site.zip -d _site
-          ls _site | head -20
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: .
 
   deploy:
     needs: build
