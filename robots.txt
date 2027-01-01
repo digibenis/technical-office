@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digibenis.github.io/technical-office/sitemap.xml
